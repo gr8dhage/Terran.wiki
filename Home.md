@@ -1,2 +1,2 @@
-Welcome to the Terran wiki!
+# Welcome to the Terran wiki!
 Not far into the future, humanity will have the ability to colonize other planets. What will it mean for first settlers on new planets? Will they fight territorial wars like the last millennium on Earth? Will Earth hold a dominant place in the confederation of human planets? Will we collaborate or fight with alien species? All these questions are quite perplexing. Yet, we are closer than ever to take our first steps on our neighbor planet of Mars. This wiki aims to be a guide of sorts to define the directives for humans colonizing other planets. The principles entailed will try to ensure the long term sustained growth and progress of our species.
